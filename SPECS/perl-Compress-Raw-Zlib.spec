@@ -8,7 +8,7 @@
 
 Name:           perl-Compress-Raw-Zlib
 Version:        2.212
-Release:        512%{?dist}
+Release:        513%{?dist}
 Summary:        Low-level interface to the zlib compression library
 # Zlib.xs:  (GPL-1.0-or-later OR Artistic-1.0-Perl) AND Zlib
 # Others:   GPL-1.0-or-later OR Artistic-1.0-Perl
@@ -161,6 +161,9 @@ make test COMPRESS_ZLIB_RUN_MOST=1
 %{_libexecdir}/%{name}
 
 %changelog
+* Mon Dec 08 2025 Jitka Plesnikova <jplesnik@redhat.com> - 2.212-513
+- Resolves: RHEL-132687 - Rebuild for latest zlib-ng
+
 * Tue Oct 29 2024 Troy Dawson <tdawson@redhat.com> - 2.212-512
 - Bump release for October 2024 mass rebuild:
   Resolves: RHEL-64018
